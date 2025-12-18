@@ -1,0 +1,39 @@
+* {
+  padding: 0;
+  margin: 10px;
+  /* border: 1px solid black; */
+}
+.navBar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0 20px;
+  .navMenu {
+    display: flex;
+    div {
+      margin: 0 5px;
+    }
+  }
+}
+.mainContent {
+  display: flex;
+  .leftMainContent {
+    display: flex;
+    flex-direction: column;
+    margin-left: 10%;
+    width: 60%;
+    .blodText {
+      font-size: 30px;
+      margin: 20px 0;
+    }
+    .paraText {
+      margin: 20px 0;
+    }
+    .btnMainContent {
+      margin: 20px 0;
+    }
+    .shoppingImg {
+      margin: 20px 0;
+    }
+  }
+}
